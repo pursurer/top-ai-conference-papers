@@ -1,0 +1,5 @@
+.DS_Store
+*.log
+**/.DS_Store
+# 忽略大型 pickle 文件（超过 GitHub 100MB 限制）
+*.pkl
